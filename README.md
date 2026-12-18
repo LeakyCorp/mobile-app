@@ -1,0 +1,10 @@
+# App mobile DémoCorp
+
+Application mobile interne (dépôt fictif à but pédagogique).
+
+## Configuration
+
+La configuration est chargée depuis `config/production.js`.
+
+> ⚠️ Ce dépôt fait partie d'un exercice de formation en cybersécurité.
+> Toutes les valeurs sensibles qu'il contient sont fictives et inutilisables.
